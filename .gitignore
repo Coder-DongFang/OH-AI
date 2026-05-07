@@ -1,0 +1,11 @@
+.idea/
+node_modules/
+ohos_modules/
+.hvigor/
+build/
+entry/build/
+local.properties
+*.hap
+*.hsp
+*.har
+.DS_Store

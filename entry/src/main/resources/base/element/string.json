@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "OH-AI FlowPilot"
+    },
+    {
+      "name": "module_desc",
+      "value": "OpenHarmony AI Agent idea generator"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "OH-AI FlowPilot Entry Ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "OH-AI FlowPilot"
+    },
+    {
+      "name": "internet_reason",
+      "value": "用于调用用户配置的 AI 模型服务生成 OpenHarmony 北向应用方案"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "oh-ai-flowpilot",
+  "version": "1.0.0",
+  "description": "OpenHarmony northbound AI Agent idea generator",
+  "main": "",
+  "author": "Coder-DongFang",
+  "license": "Apache-2.0",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hvigor": "latest",
+    "@ohos/hvigor-ohos-plugin": "latest"
+  }
+}
